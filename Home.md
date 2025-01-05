@@ -1,2 +1,5 @@
-Welcome to the The-Effect-of-Zinc-on-Lactuca-sativa-Under-Drought-Conditions wiki!
-[Poster Board Zinc and Lettuce V6(FINAL 2) .pdf](https://github.com/user-attachments/files/18311021/Poster.Board.Zinc.and.Lettuce.V6.FINAL.2.pdf)
+Drought significantly reduces plant growth, soil moisture, and nutrient availability, leading to lower forage yield and plant productivity, particularly in grassland ecosystems. It impacts cellular processes by causing water loss, stomatal closure, and reduced photosynthesis, which ultimately damage plant structures and growth. Climate change is increasing the frequency and severity of droughts, posing a growing threat to global food security by reducing crop yields and impacting vulnerable populations. Zinc, a crucial micronutrient, has been shown to enhance plant growth under normal conditions by improving root development, chlorophyll content, and photosynthetic activity. Researchers suggest zinc supplementation as a potential solution to mitigate the adverse effects of drought on plant growth and crop yield.
+
+Link to research plan: [Proposal Project Guidelines V3- Bryan, Joyce, Ethan.pdf](https://github.com/user-attachments/files/18311099/Proposal.Project.Guidelines.V3-.Bryan.Joyce.Ethan.pdf)
+
+Link to presentation: [Poster Board Zinc and Lettuce V6(FINAL 2) .pdf](https://github.com/user-attachments/files/18311021/Poster.Board.Zinc.and.Lettuce.V6.FINAL.2.pdf)
